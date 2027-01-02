@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /fatehpos/
+
+Sitemap: https://mjdc.my/sitemap.xml
