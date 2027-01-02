@@ -2,10 +2,10 @@
 <html lang="ms">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Miftahul Jannah Dakwah Centre (MJDC) · Kg Guar, Alor Setar</title>
 <meta name="description" content="Miftahul Jannah Dakwah Centre: pusat dakwah di Kg Guar, Mukim Langgar, Alor Setar, Kedah. Kelas al-Quran, kuliah dhuha, bimbingan saudara baru dan kebajikan, semuanya percuma.">
-<meta name="theme-color" content="#12302C">
+<meta name="theme-color" content="#2a2521">
 <meta property="og:title" content="Miftahul Jannah Dakwah Centre">
 <meta property="og:description" content="Membuka jalan ilmu, membimbing langkah ke syurga. Kg Guar, Mukim Langgar, Alor Setar, Kedah.">
 <meta property="og:image" content="https://mjdc.my/img/hero.jpg">
@@ -14,643 +14,825 @@
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--g:#12302C;--g2:#1c453f;--cr:#F8F3E9;--cr2:#EFE6D4;--gd:#C9A24D;--gd2:#8E6414;--tx:#24312e;--mut:#5f6b67;--line:#ddd2bb;--r:16px}
+:root{
+  --ink:#2a2521;--stone:#5d554d;--mist:#ece6dd;--sand:#d8cdbd;
+  --brown:#6e5638;--brown2:#5a452b;--gold:#b8934f;--wh:#f7f4ef;
+  --fs-title:min(5.4vw,10.5vh);
+}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:"Source Sans 3",system-ui,sans-serif;color:var(--tx);background:var(--cr);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+html,body{height:100%;overflow:hidden}
+body{font-family:Lato,system-ui,sans-serif;color:var(--ink);background:#8a8178;font-size:15.5px;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:Lora,Georgia,serif;color:var(--g);line-height:1.2;font-weight:600}
-h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
-h3{font-size:21px}
-.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
-section{padding:84px 0}
-.eyebrow{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gd2);margin-bottom:10px}
-.lead{font-size:19px;color:var(--mut);max-width:680px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;transition:transform .15s,background .15s;border:0;cursor:pointer;font-family:inherit}
-.btn:hover{transform:translateY(-1px)}
-.btn-gd{background:var(--gd);color:var(--g)}
-.btn-gd:hover{background:#d7b463}
-.btn-ol{border:1.5px solid rgba(248,243,233,.6);color:var(--cr)}
-.btn-ol:hover{background:rgba(248,243,233,.1)}
-.btn-g{background:var(--g);color:var(--cr)}
-.btn-g:hover{background:var(--g2)}
-.ic{width:20px;height:20px;flex-shrink:0}
+button{font-family:inherit}
+.ic{width:18px;height:18px;flex-shrink:0}
 
-/* nav */
-.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .25s,box-shadow .25s}
-.nav.solid{background:var(--g);box-shadow:0 2px 18px rgba(0,0,0,.18)}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cr)}
-.brand img{height:40px;width:auto}
-.brand b{font-family:Lora,serif;font-size:18px;font-weight:600;line-height:1.1}
-.brand small{display:block;font-size:12px;opacity:.75;font-family:"Source Sans 3";font-weight:400;letter-spacing:.04em}
-.links{display:flex;align-items:center;gap:26px}
-.links a{color:var(--cr);text-decoration:none;font-weight:600;font-size:15px;opacity:.9}
-.links a:hover{opacity:1;color:var(--gd)}
-.links .btn{padding:9px 18px;font-size:15px;opacity:1}
-.links .btn:hover{color:var(--g)}
-.burger{display:none;background:none;border:0;color:var(--cr);padding:8px;cursor:pointer}
+/* latar belakang kabur di luar bingkai */
+.bg{position:fixed;inset:-60px;background:url(img/hero.jpg) center/cover;filter:blur(34px) saturate(.55)}
+.bg::after{content:"";position:absolute;inset:0;background:rgba(128,118,108,.55)}
 
-/* hero */
-.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;color:var(--cr);background:var(--g) url(img/hero.jpg) center/cover no-repeat;padding:140px 0 70px}
-.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,48,44,.55) 0%,rgba(18,48,44,.55) 35%,rgba(18,48,44,.93) 100%)}
-.hero .wrap{position:relative;width:100%}
-.hero-logo{height:96px;width:auto;margin-bottom:26px}
-.hero h1{color:var(--cr);font-size:clamp(38px,6.4vw,70px);font-weight:600;max-width:820px}
-.hero .tag{font-family:Lora,serif;font-style:italic;color:var(--gd);font-size:clamp(20px,2.6vw,27px);margin:14px 0 30px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;background:rgba(248,243,233,.18);border-radius:var(--r);overflow:hidden}
-.stat{background:rgba(18,48,44,.72);padding:20px 22px;backdrop-filter:blur(4px)}
-.stat b{display:block;font-family:Lora,serif;font-size:30px;color:var(--gd);font-weight:600;line-height:1.1}
-.stat span{font-size:14px;opacity:.85}
+/* bingkai app */
+.app{position:fixed;inset:18px;border-radius:18px;overflow:hidden;background:#1d1a17;box-shadow:0 30px 90px rgba(30,22,16,.45)}
 
-/* about */
-.two{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
-.about-img{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;box-shadow:0 20px 50px rgba(18,48,44,.18)}
-.about-img img{width:100%;height:100%;object-fit:cover}
-.meaning{margin-top:28px;padding:22px 24px;border-left:3px solid var(--gd);background:var(--cr2);border-radius:0 12px 12px 0}
-.meaning p{font-family:Lora,serif;font-size:20px;color:var(--g)}
-.meaning p i{color:var(--gd2)}
-.about p+p{margin-top:12px}
+/* header */
+.top{position:absolute;top:0;left:0;right:0;height:76px;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:0 34px 0 38px;pointer-events:none}
+.top>*{pointer-events:auto}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--wh);transition:color .4s}
+.brand img{height:34px;width:auto;transition:filter .4s}
+.brand b{font-size:12.5px;font-weight:700;letter-spacing:.2em;line-height:1.35;text-transform:uppercase}
+.brand b span{display:block;font-weight:400;opacity:.8}
+.app.light .brand{color:var(--ink)}
+.app.light .brand img{filter:brightness(.25) sepia(.4)}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a{font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--wh);text-shadow:0 1px 10px rgba(0,0,0,.35);opacity:.86;padding:6px 0;border-bottom:1px solid transparent;transition:opacity .2s,border-color .2s}
+.menu a:hover{opacity:1}
+.menu a.on{opacity:1;border-color:var(--wh)}
+.menu a.give{color:#f0d79e}
+.burger{display:none;background:none;border:0;color:var(--wh);padding:8px;cursor:pointer}
+.app.light .burger{color:var(--ink)}
 
-/* timeline */
-.dark{background:var(--g);color:var(--cr)}
-.dark h2,.dark h3{color:var(--cr)}
-.dark .eyebrow{color:var(--gd)}
-.dark .lead{color:rgba(248,243,233,.75)}
-.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:44px;position:relative}
-.tl::before{content:"";position:absolute;left:0;right:0;top:9px;height:1px;background:rgba(201,162,77,.45)}
-.tl div{position:relative;padding-top:34px}
-.tl div::before{content:"";position:absolute;top:2px;left:0;width:15px;height:15px;border-radius:50%;background:var(--gd);box-shadow:0 0 0 5px var(--g)}
-.tl b{font-family:Lora,serif;font-size:22px;color:var(--gd);display:block}
-.tl span{font-size:14px;opacity:.7;display:block;margin:2px 0 8px}
-.tl p{font-size:16px;opacity:.92}
-.rasmi{margin-top:64px;display:grid;grid-template-columns:1fr 1.6fr;gap:40px;align-items:center;background:rgba(248,243,233,.05);border:1px solid rgba(248,243,233,.12);border-radius:20px;padding:30px}
-.rasmi h3{font-size:25px;margin-bottom:6px}
-.rasmi .dt{color:var(--gd);font-weight:600;margin-bottom:12px}
-.rasmi p{opacity:.85}
-.pics3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
-.pics3 img{border-radius:12px;aspect-ratio:1;object-fit:cover;width:100%}
+/* page */
+.pg{position:absolute;inset:0;display:grid;grid-template-columns:44% 56%;visibility:hidden;opacity:0;transition:opacity .7s ease,visibility 0s linear .7s}
+.pg.on{visibility:visible;opacity:1;transition:opacity .7s ease}
+.L{position:relative;overflow:hidden;display:flex;flex-direction:column;padding:104px 46px 34px 52px;min-height:0}
+.L::before{content:"";position:absolute;inset:-50px;background:var(--img) center/cover;filter:blur(26px) saturate(.6);transform:scale(1.1)}
+.L::after{content:"";position:absolute;inset:0;background:rgba(236,230,221,.86)}
+.L>*{position:relative;z-index:1}
+.R{position:relative;overflow:hidden;background:#2a2521;min-height:0}
+.R .ph{position:absolute;inset:0;background:var(--img) center/cover;transform:scale(1.08);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}
+.pg.on .R .ph{transform:scale(1)}
+.R .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,16,13,.35) 0%,rgba(20,16,13,0) 24%,rgba(20,16,13,0) 45%,rgba(20,16,13,.72) 100%)}
+.R .box{position:absolute;inset:100px 86px 96px 40px;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;color:var(--wh);z-index:2}
 
-/* visi misi */
-.vm{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px}
-.visi{background:var(--g);color:var(--cr);border-radius:20px;padding:40px;position:relative;overflow:hidden}
-.visi::after{content:"";position:absolute;right:-40px;bottom:-40px;width:220px;height:240px;background:url(img/logo.png) center/contain no-repeat;opacity:.07}
-.visi .eyebrow{color:var(--gd)}
-.visi p{font-family:Lora,serif;font-size:clamp(22px,2.6vw,28px);line-height:1.4}
-.misi{display:grid;gap:4px}
-.misi div{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
-.misi div:last-child{border:0}
-.misi .n{font-family:Lora,serif;font-size:22px;color:var(--gd2);font-weight:600}
-.misi b{display:block;color:var(--g);font-size:18px}
-.misi span{color:var(--mut)}
+/* animasi masuk */
+.L .in>*,.R .box>*{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}
+.pg.on .L .in>*,.pg.on .R .box>*{opacity:1;transform:none}
+.pg.on .L .in>*:nth-child(2),.pg.on .R .box>*:nth-child(2){transition-delay:.08s}
+.pg.on .L .in>*:nth-child(3),.pg.on .R .box>*:nth-child(3){transition-delay:.16s}
+.pg.on .L .in>*:nth-child(4),.pg.on .R .box>*:nth-child(4){transition-delay:.24s}
+.pg.on .L .in>*:nth-child(n+5){transition-delay:.3s}
 
-/* pendekatan */
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.card .ico{width:48px;height:48px;border-radius:12px;background:var(--cr2);display:flex;align-items:center;justify-content:center;color:var(--gd2);margin-bottom:16px}
-.card h3{margin-bottom:6px}
-.card p{color:var(--mut)}
-.quote{margin-top:10px;font-family:Lora,serif;font-style:italic;color:var(--gd2)}
+/* tipografi panel */
+.in{display:flex;flex-direction:column;min-height:0;flex:1}
+.eb{font-size:11.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--brown)}
+.tt{font-weight:900;font-size:var(--fs-title);line-height:.95;letter-spacing:.05em;text-transform:uppercase;margin:8px 0 16px;color:var(--ink);
+  background:linear-gradient(rgba(42,37,33,.5),rgba(42,37,33,.5)),var(--img) center 40%/cover;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.lead{font-size:16.5px;color:var(--stone)}
+.scroll{overflow-y:auto;min-height:0;flex:1;padding-right:6px;scrollbar-width:thin;scrollbar-color:rgba(110,86,56,.35) transparent}
+.scroll::-webkit-scrollbar{width:4px}.scroll::-webkit-scrollbar-thumb{background:rgba(110,86,56,.35);border-radius:4px}
+.ln{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px;cursor:pointer;background:none;border-top:0;border-left:0;border-right:0;color:inherit}
 
-/* bidang */
-.bidang{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:40px}
-.bd{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:24px 20px;display:flex;flex-direction:column}
-.bd .ico{color:var(--gd2);margin-bottom:14px}
-.bd h3{font-size:19px;margin-bottom:8px}
-.bd p{font-size:15px;color:var(--mut)}
-.free{margin-top:22px;background:var(--g);color:var(--cr);border-radius:var(--r);padding:20px 26px;font-size:18px}
-.free b{color:var(--gd)}
+/* tab dalam page */
+.tabs{display:flex;gap:22px;flex-wrap:wrap;margin-bottom:16px;border-bottom:1px solid rgba(42,37,33,.14)}
+.tabs button{background:none;border:0;font-size:11.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--stone);padding:8px 0 10px;cursor:pointer;border-bottom:2px solid transparent;margin-bottom:-1px}
+.tabs button.on{color:var(--ink);border-color:var(--brown)}
+.pane{display:none}.pane.on{display:block;animation:fade .45s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
-/* kuliah */
-.tabs{display:none;gap:8px;margin:28px 0 18px;flex-wrap:wrap}
-.tabs button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 16px;font:600 15px "Source Sans 3";color:var(--g);cursor:pointer}
-.tabs button.on{background:var(--g);color:var(--cr);border-color:var(--g)}
-.ktable{width:100%;border-collapse:separate;border-spacing:0;margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.ktable th{background:var(--g);color:var(--cr);text-align:left;padding:14px 18px;font-weight:600;font-size:15px}
-.ktable th:first-child{width:96px}
-.ktable td{padding:16px 18px;border-top:1px solid var(--line);vertical-align:top}
-.ktable td:first-child{font-family:Lora,serif;color:var(--gd2);font-weight:600;font-size:18px}
-.ktable b{display:block;color:var(--g);font-weight:700}
-.ktable span{font-size:14px;color:var(--mut)}
-.note{font-size:14px;color:var(--mut);margin-top:10px}
-.weekly{display:grid;grid-template-columns:1.2fr .8fr;gap:22px;margin-top:40px}
-.wk{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
-.wk h3{margin-bottom:12px}
-.wk li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
-.wk li:last-child{border:0}
-.wk li b{color:var(--g)}
-.wk li span{color:var(--mut);text-align:right}
-.port{background:var(--gd);color:var(--g);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;justify-content:center}
-.port h3{color:var(--g);font-size:25px}
-.port p{font-weight:600;margin-top:6px}
-.nums{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
-.num{border:1px solid var(--line);border-radius:var(--r);padding:22px 26px;background:var(--cr2)}
-.num b{font-family:Lora,serif;font-size:42px;color:var(--g);line-height:1}
-.num p{color:var(--mut);margin-top:6px}
+/* kad kaca di panel kanan */
+.glass{background:rgba(32,27,23,.5);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(247,244,239,.16);border-radius:12px;padding:18px 20px}
+.glass h3{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#f0d79e;margin-bottom:10px}
 
-/* galeri */
-.gal{margin-top:40px;display:grid;gap:42px}
-.gal h3{margin-bottom:6px}
-.gal .sub{color:var(--mut);margin-bottom:16px}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.grid3 figure{border-radius:14px;overflow:hidden;position:relative;aspect-ratio:1;background:var(--cr2);cursor:zoom-in}
-.grid3 img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
-.grid3 figure:hover img{transform:scale(1.04)}
-.grid3 figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(18,48,44,.85));color:var(--cr);font-weight:600;font-size:15px}
-.lb{position:fixed;inset:0;background:rgba(10,25,23,.92);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
+/* ====== UTAMA (hero) ====== */
+.hero{grid-template-columns:50% 50%}
+.hero .L{padding:0}
+.hero .L::after{background:rgba(112,101,90,.42)}
+.hero .L .foot{position:absolute;left:52px;bottom:40px;right:40px;color:var(--wh);z-index:3}
+.hero .foot p{font-style:italic;font-size:15px;max-width:330px;margin-bottom:14px;text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.hero .foot .row{display:flex;gap:24px;flex-wrap:wrap}
+.slides{position:absolute;inset:0}
+.slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.4s ease,transform 7s linear}
+.slides img.on{opacity:1;transform:scale(1)}
+.hero .R .shade{background:linear-gradient(180deg,rgba(20,16,13,.35) 0%,rgba(20,16,13,0) 26%,rgba(20,16,13,0) 60%,rgba(20,16,13,.5) 100%)}
+.cap{position:absolute;left:34px;bottom:40px;z-index:3;color:var(--wh);font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:700;opacity:.85}
+.xt{position:absolute;inset:0;z-index:4;pointer-events:none}
+.xt .cp{position:absolute;inset:0}
+.xt .cp.l{clip-path:inset(0 50% 0 0)}
+.xt .cp.r{clip-path:inset(0 0 0 50%)}
+.xt-in{position:absolute;left:0;right:0;top:33%}
+.xt .mark{position:absolute;left:10.4%;top:calc(33% - 92px);height:66px;width:auto;opacity:.9}
+.xt .sm{display:block;padding-left:10.6%;font-size:11.5px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;margin-bottom:10px}
+.xt .w{display:block;font-weight:900;font-size:min(7.3vw,15vh);line-height:.98;letter-spacing:.05em;white-space:nowrap}
+.xt .w1{padding-left:10%}
+.xt .w2{padding-left:35%}
+.cp.l .sm{color:var(--wh)}
+.cp.l .w1{background:linear-gradient(rgba(30,24,19,.5),rgba(30,24,19,.5)),url(img/majlis-1.jpg) center 55%/cover;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cp.l .w2{color:var(--ink)}
+.cp.r .sm,.cp.r .w{color:var(--wh);text-shadow:0 2px 24px rgba(0,0,0,.28)}
+.hero .stats{position:absolute;right:86px;top:96px;z-index:3;display:flex;gap:26px;color:var(--wh);text-align:right}
+.stats b{display:block;font-size:22px;font-weight:900;letter-spacing:.03em;line-height:1.1}
+.stats span{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;opacity:.82}
+
+/* ====== TENTANG ====== */
+.meaning{margin-top:16px;border-left:2px solid var(--gold);padding:4px 0 4px 16px;font-size:19px;color:var(--ink)}
+.meaning i{color:var(--brown)}
+.visi{font-size:18px;line-height:1.45;color:var(--ink);font-style:italic;margin-bottom:14px}
+.misi{list-style:none;counter-reset:m}
+.misi li{display:grid;grid-template-columns:34px 1fr;padding:7px 0;border-top:1px solid rgba(42,37,33,.12)}
+.misi li::before{counter-increment:m;content:"0" counter(m);font-weight:900;color:var(--gold);font-size:14px;padding-top:2px}
+.misi b{display:block;font-size:15px}
+.misi span{font-size:14px;color:var(--stone)}
+.appr{display:grid;gap:12px;margin-top:14px}
+.appr div{display:grid;grid-template-columns:38px 1fr;gap:10px;align-items:start}
+.appr .ico{width:38px;height:38px;border-radius:50%;border:1px solid rgba(110,86,56,.35);display:flex;align-items:center;justify-content:center;color:var(--brown)}
+.appr b{display:block}
+.appr span{font-size:14.5px;color:var(--stone)}
+.quote{font-style:italic;color:var(--brown);margin-top:6px}
+.fd{display:grid;grid-template-columns:110px 1fr;gap:18px;align-items:start}
+.fd img{width:110px;height:138px;object-fit:cover;border-radius:8px}
+.fd h4{font-size:19px;line-height:1.25;margin-bottom:4px}
+.fd .role{color:var(--brown);font-size:14px;font-weight:700;margin-bottom:8px}
+.fd p{font-size:14.5px;color:var(--stone)}
+.ros{display:inline-block;margin-top:12px;border:1px solid rgba(110,86,56,.4);border-radius:8px;padding:8px 12px}
+.ros small{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brown);font-weight:700}
+.ros b{letter-spacing:.04em}
+.tl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;position:relative}
+.tl::before{content:"";position:absolute;left:0;right:0;top:5px;height:1px;background:rgba(240,215,158,.5)}
+.tl div{position:relative;padding-top:20px}
+.tl div::before{content:"";position:absolute;top:0;left:0;width:11px;height:11px;transform:rotate(45deg);background:#f0d79e}
+.tl b{display:block;font-size:14.5px;font-weight:900}
+.tl span{display:block;font-size:12px;opacity:.75;margin:1px 0 4px}
+.tl p{font-size:13px;opacity:.92;line-height:1.4}
+.rs{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center}
+.rs p{font-size:13.5px;line-height:1.45}
+.rs p b{display:block;font-size:14.5px}
+.th{display:flex;gap:8px}
+.th button{width:62px;height:46px;border:0;border-radius:6px;overflow:hidden;cursor:zoom-in;padding:0;background:#000}
+.th img{width:100%;height:100%;object-fit:cover}
+
+/* ====== PROGRAM ====== */
+.bd{list-style:none}
+.bd li{display:grid;grid-template-columns:40px 1fr;gap:12px;padding:10px 0;border-top:1px solid rgba(42,37,33,.12);align-items:center}
+.bd li:first-child{border-top:0}
+.bd .ico{width:40px;height:40px;border-radius:50%;background:rgba(110,86,56,.1);display:flex;align-items:center;justify-content:center;color:var(--brown)}
+.bd b{display:block;font-size:16px}
+.bd span{font-size:14px;color:var(--stone)}
+.free{margin-top:12px;font-size:15px;background:var(--ink);color:var(--wh);border-radius:10px;padding:12px 16px}
+.free b{color:#f0d79e}
+.two{display:grid;grid-template-columns:1.25fr .75fr;gap:14px}
+.wl{list-style:none}
+.wl li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(247,244,239,.14);font-size:14.5px}
+.wl li:first-child{border-top:0;padding-top:0}
+.wl li span{opacity:.8;text-align:right;white-space:nowrap}
+.gold{background:var(--gold);color:var(--ink);border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center}
+.gold small{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.gold b{font-size:21px;font-weight:900;line-height:1.15;margin:4px 0}
+.gold span{font-size:14px;font-weight:700}
+
+/* ====== JADUAL ====== */
+.wk{display:flex;gap:8px;margin:16px 0 18px;flex-wrap:wrap}
+.wk button{border:1px solid rgba(42,37,33,.25);background:transparent;border-radius:6px;padding:9px 14px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);cursor:pointer}
+.wk button.on{background:var(--brown);border-color:var(--brown);color:var(--wh)}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto}
+.nums div{border-top:1px solid rgba(42,37,33,.2);padding-top:10px}
+.nums b{display:block;font-size:30px;font-weight:900;line-height:1;color:var(--brown)}
+.nums span{font-size:13.5px;color:var(--stone)}
+.days{justify-content:center!important}
+.day{display:grid;grid-template-columns:82px 1fr;gap:16px;align-items:center}
+.day .d{font-size:12px;font-weight:900;letter-spacing:.2em;text-transform:uppercase;color:#f0d79e;border-right:1px solid rgba(247,244,239,.2);padding:6px 0}
+.day b{display:block;font-size:17px;line-height:1.3}
+.day span{font-size:13.5px;opacity:.82}
+
+/* ====== GALERI ====== */
+.alb{list-style:none}
+.alb li{border-top:1px solid rgba(42,37,33,.12)}
+.alb button{width:100%;text-align:left;background:none;border:0;padding:13px 0;cursor:pointer;display:grid;grid-template-columns:28px 1fr;gap:10px;color:var(--ink)}
+.alb button .n{font-weight:900;color:var(--sand);font-size:14px;padding-top:2px;transition:color .2s}
+.alb button b{display:block;font-size:16px}
+.alb button span.s{font-size:13.5px;color:var(--stone)}
+.alb button.on .n{color:var(--gold)}
+.alb button.on b{color:var(--brown)}
+.gv{position:absolute;inset:0;cursor:zoom-in}
+.gv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:fade .6s}
+.gcap{font-size:18px;font-weight:700}
+.gcap small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.75;font-weight:700;margin-bottom:3px}
+.gth{display:flex;gap:8px}
+.gth button{width:84px;height:62px;border-radius:6px;overflow:hidden;border:2px solid transparent;padding:0;cursor:pointer;background:#000;opacity:.7;transition:opacity .2s,border-color .2s}
+.gth button.on{border-color:#f0d79e;opacity:1}
+.gth img{width:100%;height:100%;object-fit:cover}
+
+/* ====== WAKAF ====== */
+.need h4{font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brown);margin:14px 0 4px}
+.need ul{list-style:none}
+.need li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-top:1px solid rgba(42,37,33,.12);font-size:15px}
+.need li b{white-space:nowrap}
+.need .tot{font-weight:900;margin-top:6px}
+.asof{font-size:13px;color:var(--stone);margin-top:12px}
+.wf2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.wf{background:rgba(247,244,239,.95);color:var(--ink);border-radius:12px;overflow:hidden}
+.wf img{width:100%;aspect-ratio:2.1/1;object-fit:cover}
+.wf .c{padding:14px 16px 16px}
+.wf h5{font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brown)}
+.wf .pr{font-size:27px;font-weight:900;line-height:1.1;margin:2px 0 4px}
+.wf p{font-size:13.5px;color:var(--stone)}
+.wf .tg{margin-top:8px;background:var(--mist);border-radius:8px;padding:8px 10px;color:var(--ink)}
+
+/* ====== SUMBANG ====== */
+.acc{display:flex;justify-content:space-between;align-items:center;gap:14px;background:rgba(255,255,255,.5);border:1px solid rgba(42,37,33,.12);border-radius:10px;padding:14px 16px;margin-bottom:10px}
+.acc small{display:block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brown)}
+.acc b{display:block;font-size:23px;font-weight:900;letter-spacing:.05em;line-height:1.2}
+.acc span{font-size:13.5px;color:var(--stone)}
+.copy{background:var(--brown);color:var(--wh);border:0;border-radius:6px;padding:9px 14px;font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;white-space:nowrap}
+.copy:hover{background:var(--brown2)}
+.amj{font-size:13px;color:var(--stone)}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:6px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer}
+.btn-b{background:var(--brown);color:var(--wh)}
+.btn-b:hover{background:var(--brown2)}
+.btn-o{border:1px solid rgba(42,37,33,.35);color:var(--ink)}
+.btn-o:hover{background:rgba(42,37,33,.06)}
+.qrw{display:flex;gap:18px;align-items:center;background:rgba(247,244,239,.96);color:var(--ink);border-radius:12px;padding:16px;align-self:flex-start;max-width:420px}
+.qrw img{width:150px;border-radius:6px}
+.qrw b{display:block;font-size:17px;font-weight:900;line-height:1.25}
+.qrw span{font-size:13.5px;color:var(--stone)}
+.biz{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+.biz div{font-size:13.5px;line-height:1.4}
+.biz div b{display:block;font-size:14.5px}
+.biz a{color:#f0d79e;font-weight:700;text-decoration:none}
+
+/* ====== HUBUNGI ====== */
+.ci{display:grid;grid-template-columns:38px 1fr;gap:12px;margin-top:14px}
+.ci .ico{width:38px;height:38px;border-radius:50%;background:var(--ink);color:#f0d79e;display:flex;align-items:center;justify-content:center}
+.ci small{display:block;font-size:11px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--brown)}
+.ci p{font-size:16px}
+.ci a{text-decoration:none}
+.join{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.foot2{margin-top:auto;padding-top:14px;border-top:1px solid rgba(42,37,33,.14);font-size:12.5px;color:var(--stone);line-height:1.5}
+.foot2 a{color:var(--brown);font-weight:700;text-decoration:none}
+.map{position:absolute;inset:0;background:var(--mist)}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.6) contrast(.95)}
+
+/* ====== navigasi page ====== */
+.dots{position:absolute;right:28px;top:50%;transform:translateY(-50%);z-index:25;display:flex;flex-direction:column;align-items:center;gap:14px}
+.dots::before,.dots::after{content:"";width:1px;height:46px;background:rgba(247,244,239,.75)}
+.dots button{width:10px;height:10px;transform:rotate(45deg);border:1px solid var(--wh);background:transparent;cursor:pointer;padding:0;box-shadow:0 0 8px rgba(0,0,0,.25);transition:background .25s,transform .25s}
+.dots button.on{background:var(--wh);transform:rotate(45deg) scale(1.2)}
+.ctrl{position:absolute;right:28px;bottom:28px;z-index:25;display:flex;align-items:center;gap:10px}
+.ctrl .ct{color:var(--wh);font-size:12px;font-weight:700;letter-spacing:.18em;margin-right:6px;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.ctrl .ct b{font-weight:900}
+.ar{width:42px;height:42px;border:0;border-radius:4px;background:var(--brown);color:var(--wh);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:background .2s}
+.ar:hover{background:var(--brown2)}
+.ar:disabled{opacity:.45;cursor:default}
+.wa{width:42px;height:42px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);margin-right:4px}
+.wa svg{width:22px;height:22px}
+
+.lb{position:fixed;inset:0;background:rgba(20,16,13,.93);z-index:100;display:none;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .lb.on{display:flex}
-.lb img{max-height:88vh;border-radius:12px}
+.lb img{max-height:88vh;max-width:92vw;border-radius:8px}
 
-/* pengasas */
-.founder{display:grid;grid-template-columns:320px 1fr;gap:50px;align-items:center}
-.founder img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.founder h2{margin-bottom:4px}
-.founder .role{color:var(--gd);font-weight:600;margin-bottom:18px}
-.founder p{opacity:.88;max-width:560px}
-.ros{display:inline-block;margin-top:22px;border:1px solid rgba(201,162,77,.5);border-radius:12px;padding:12px 18px}
-.ros small{display:block;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--gd)}
-.ros b{font-size:19px;letter-spacing:.03em}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 
-/* perniagaan */
-.biz{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
-.bz{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
-.bz .im{aspect-ratio:4/3;background:var(--cr2);display:flex;align-items:center;justify-content:center;color:var(--gd2)}
-.bz .im img{width:100%;height:100%;object-fit:cover}
-.bz .bd2{padding:20px;flex:1;display:flex;flex-direction:column}
-.bz h3{font-size:19px;margin-bottom:6px}
-.bz p{font-size:15px;color:var(--mut);flex:1}
-.bz a.wa{margin-top:14px;font-weight:700;color:var(--gd2);text-decoration:none;font-size:15px}
-.support{margin-top:18px;color:var(--mut)}
-
-/* wakaf */
-.needs{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
-.need{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.need h3{margin-bottom:12px}
-.need li{list-style:none;display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line)}
-.need li:last-child{border:0}
-.need li b{color:var(--gd2);white-space:nowrap}
-.need .tot{margin-top:12px;font-weight:700;color:var(--g)}
-.wakaf{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
-.wf{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-.wf img{width:100%;aspect-ratio:2.2/1;object-fit:cover}
-.wf .in{padding:24px}
-.wf .price{font-size:34px;font-weight:700;color:var(--gd2);line-height:1.1;margin:4px 0 8px}
-.wf p{color:var(--mut)}
-.wf .tgt{margin-top:12px;background:var(--cr2);border-radius:10px;padding:12px 14px;font-size:15px;color:var(--g)}
-.asof{font-size:14px;color:var(--mut);margin-top:14px}
-
-/* sumbang */
-.give{display:grid;grid-template-columns:1.3fr .7fr;gap:26px;margin-top:40px;align-items:stretch}
-.accs{display:grid;gap:16px}
-.acc{background:rgba(248,243,233,.06);border:1px solid rgba(248,243,233,.16);border-radius:var(--r);padding:22px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px}
-.acc small{display:block;color:var(--gd);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
-.acc b{display:block;font-size:26px;letter-spacing:.04em;margin:2px 0}
-.acc span{opacity:.8;font-size:15px}
-.copy{background:var(--gd);color:var(--g);border:0;border-radius:999px;padding:9px 16px;font:700 14px "Source Sans 3";cursor:pointer;white-space:nowrap}
-.amj{font-size:14px;opacity:.7}
-.qr{background:var(--cr);color:var(--g);border-radius:var(--r);padding:22px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.qr img{width:100%;max-width:230px;border-radius:12px}
-.qr b{margin-top:12px}
-.qr span{font-size:14px;color:var(--mut)}
-.after{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid rgba(248,243,233,.16);padding-top:22px}
-
-/* hubungi */
-.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:stretch}
-.cinfo{display:grid;gap:18px;align-content:start}
-.ci{display:flex;gap:14px}
-.ci .ico{width:46px;height:46px;border-radius:12px;background:var(--g);color:var(--gd);display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.ci small{display:block;font-weight:700;color:var(--gd2);letter-spacing:.06em;text-transform:uppercase;font-size:13px}
-.ci p{font-size:18px;color:var(--g)}
-.map{border-radius:var(--r);overflow:hidden;min-height:380px;border:1px solid var(--line);background:var(--cr2)}
-.map iframe{width:100%;height:100%;min-height:380px;border:0;display:block}
-.join{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
-
-/* footer */
-footer{background:#0c221f;color:rgba(248,243,233,.75);padding:46px 0 30px;font-size:15px}
-footer .row{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start}
-footer .brand b{color:var(--cr)}
-footer a{color:var(--cr);text-decoration:none}
-footer a:hover{color:var(--gd)}
-footer .fl{display:flex;gap:22px;flex-wrap:wrap}
-footer .bot{margin-top:30px;padding-top:20px;border-top:1px solid rgba(248,243,233,.12);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;opacity:.75}
-
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
-.fab svg{width:30px;height:30px}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-@media (max-width:1000px){
-  .bidang{grid-template-columns:repeat(2,1fr)}.bidang .bd:last-child{grid-column:1/-1}
-  .biz{grid-template-columns:repeat(2,1fr)}
-  .tl{grid-template-columns:repeat(2,1fr);row-gap:36px}.tl::before{display:none}
+/* ====== skrin rendah (laptop kecil) ====== */
+@media (min-width:861px) and (max-height:700px){
+  body{font-size:14.5px}
+  .L{padding-top:88px;padding-bottom:24px}
+  .R .box{top:86px;bottom:84px}
+  .lead{font-size:15px}
+  .tt{margin-bottom:10px}
 }
+
+/* ====== phone & tablet ====== */
 @media (max-width:860px){
-  section{padding:64px 0}
-  .links{position:fixed;inset:70px 0 auto 0;background:var(--g);flex-direction:column;align-items:stretch;gap:0;padding:8px 22px 22px;display:none;box-shadow:0 14px 24px rgba(0,0,0,.2)}
-  .links.open{display:flex}
-  .links a{padding:14px 0;border-bottom:1px solid rgba(248,243,233,.1)}
-  .links .btn{margin-top:14px;justify-content:center;border:0}
+  .bg{display:none}
+  .app{inset:0;border-radius:0}
+  .top{height:62px;padding:0 14px 0 18px;transition:background .3s}
+  .app.light .top{background:rgba(236,230,221,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(42,37,33,.08)}
+  .brand img{height:30px}
+  .brand b{font-size:11px}
   .burger{display:block}
-  .two,.vm,.founder,.give,.contact,.weekly,.rasmi,.needs,.wakaf{grid-template-columns:1fr}
-  .founder img{max-width:320px}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  .cards3{grid-template-columns:1fr}
-  .about-img{aspect-ratio:4/3;order:-1}
-  .tabs{display:flex}
-  .ktable thead{display:none}
-  .ktable tr{display:none}.ktable tr.on{display:block}
-  .ktable td{display:block;border-top:1px solid var(--line)}
-  .ktable td:first-child{display:none}
-  .ktable td::before{content:attr(data-d);display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gd2);margin-bottom:2px}
-  .ktable tr.on td:nth-child(2){border-top:0}
-  .nums{grid-template-columns:1fr 1fr}
-  .grid3{gap:8px}.grid3 figcaption{font-size:13px;padding:20px 10px 8px}
+  .tabs{gap:14px}.tabs button{font-size:10.5px;letter-spacing:.12em}
+  .menu{position:fixed;inset:62px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:var(--ink);padding:6px 22px 18px;display:none}
+  .menu.open{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid rgba(247,244,239,.1);font-size:13px;text-shadow:none}
+  .menu a.on{border-color:rgba(247,244,239,.1);color:#f0d79e}
+  .app.light .menu a{color:var(--wh)}
+  .pg{display:block;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .L{padding:84px 20px 22px;overflow:visible}
+  .in{flex:none}
+  .scroll{overflow:visible;flex:none;padding:0}
+  .tt{font-size:clamp(40px,13vw,64px)}
+  .R{min-height:auto}
+  .R .box{position:relative;inset:auto;padding:28px 20px 96px;min-height:300px}
+  .R .shade{background:rgba(20,16,13,.58)}
+  .dots{display:none}
+  .ctrl{right:14px;bottom:14px;bottom:calc(14px + env(safe-area-inset-bottom))}
+  .ctrl .ct{display:none}
+  .two,.wf2{grid-template-columns:1fr}
+  .tl{grid-template-columns:1fr 1fr;row-gap:18px}.tl::before{display:none}
+  .rs{grid-template-columns:1fr}
+  .nums{margin-top:18px}
+  .qrw{max-width:none;align-self:stretch}
+  .biz{grid-template-columns:1fr}
+  .map{position:relative;height:60vh}
+  .gv{position:relative;display:block;height:62vw;margin:-28px -20px 0;inset:auto}
+  .R.gal .box{padding-top:16px}
+  .R.gal .shade{display:none}
+  .R.gal{background:var(--ink)}
+  /* hero phone: atas gambar tajam, bawah kabur */
+  .hero{display:grid;grid-template-columns:1fr;grid-template-rows:58% 42%;overflow:hidden}
+  .hero .R{grid-row:1;min-height:0}
+  .hero .L{grid-row:2}
+  .hero .L .foot{left:20px;right:20px;bottom:76px;bottom:calc(76px + env(safe-area-inset-bottom))}
+  .xt .cp.l{clip-path:inset(58% 0 0 0)}
+  .xt .cp.r{clip-path:inset(0 0 42% 0)}
+  .xt-in{top:auto;bottom:42%;transform:translateY(58%)}
+  .xt .w{font-size:min(13.5vw,9vh)}
+  .xt .w1{padding-left:6%}
+  .xt .w2{padding-left:26%}
+  .xt .sm{padding-left:6.4%;font-size:10px}
+  .xt .mark{display:none}
+  .hero .stats{display:none}
+  .cap{left:20px;bottom:auto;top:76px}
+  .hero .foot p{font-size:14px}
 }
-@media (max-width:520px){
-  body{font-size:16px}
-  .hero{min-height:auto;padding:120px 0 40px}
-  .hero-logo{height:72px}
-  .stat b{font-size:24px}
-  .bidang,.biz,.nums{grid-template-columns:1fr}
-  .grid3{grid-template-columns:repeat(2,1fr)}.grid3 figure:last-child{grid-column:1/-1;aspect-ratio:2/1}
-  .acc{flex-direction:column;align-items:flex-start}
-  .acc b{font-size:22px}
-  .brand small{display:none}
-}
+@media (max-width:860px) and (max-height:640px){.hero .foot p{display:none}}
 </style>
+<noscript><style>.pg{position:relative;visibility:visible;opacity:1}html,body{overflow:auto}.app{position:relative;inset:0}.L .in>*,.R .box>*{opacity:1;transform:none}</style></noscript>
 </head>
 <body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 2-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.7 2.2 13.9 2.2 12 2.2 6.6 6.6 2.2 12 2.2S21.8 6.6 21.8 12 17.4 21.8 12 21.8zM12 0C5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12S18.6 0 12 0z"/></symbol>
-  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></symbol>
-  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
-  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.3c3 0 5.5 2.4 5.5 5.7"/></symbol>
-  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8S10.5 3 8 4s0 4 4 4zm0 0s1.5-5 4-4 0 4-4 4z"/></symbol>
-  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
-  <symbol id="i-ear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 11 3.3c-1.2 1.8-2.6 2.5-2.6 4.7a3 3 0 0 1-5.4 1.8"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.5-1.5 2-1.5 3.5"/></symbol>
-  <symbol id="i-steps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-5h5v-5h5V5h3"/></symbol>
-  <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M12 15v2"/></symbol>
-  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
-  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
-  <symbol id="i-bottle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="4" rx="1"/><path d="M8 6h8l1 3v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9z"/></symbol>
-  <symbol id="i-snow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1 19.1 4.9"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4 9l2 3-2 3M20 9l-2 3 2 3"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5c3-1.5 6.5-1.5 10 1 3.5-2.5 7-2.5 10-1v14c-3-1.5-6.5-1.5-10 1-3.5-2.5-7-2.5-10-1z"/><path d="M12 6v14"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.3c3 0 5.5 2.4 5.5 5.7"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8S10.5 3 8 4s0 4 4 4zm0 0s1.5-5 4-4 0 4-4 4z"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+  <symbol id="i-ear" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 1 1 11 3.3c-1.2 1.8-2.6 2.5-2.6 4.7a3 3 0 0 1-5.4 1.8"/><path d="M9.5 9.5a2.5 2.5 0 0 1 5 0c0 1.5-1.5 2-1.5 3.5"/></symbol>
+  <symbol id="i-steps" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h5v-5h5v-5h5V5h3"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11V7a5 5 0 0 1 10 0v4"/><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M12 15v2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 </svg>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="img/logo.png" alt="" width="36" height="40"><b>Miftahul Jannah<small>Dakwah Centre</small></b></a>
-    <nav class="links" id="links">
-      <a href="#tentang">Tentang</a>
-      <a href="#program">Program</a>
-      <a href="#kuliah">Jadual Kuliah</a>
-      <a href="#galeri">Galeri</a>
-      <a href="#wakaf">Wakaf</a>
-      <a href="#hubungi">Hubungi</a>
-      <a class="btn btn-gd" href="#sumbang">Sumbang</a>
-    </nav>
-    <button class="burger" id="burger" aria-label="Buka menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-  </div>
+<div class="bg" aria-hidden="true"></div>
+
+<div class="app" id="app">
+
+<header class="top">
+  <a class="brand" href="#utama" data-go="0"><img src="img/logo.png" alt="" width="28" height="34"><b>Miftahul Jannah<span>Dakwah Centre</span></b></a>
+  <nav class="menu" id="menu" aria-label="Menu utama">
+    <a href="#tentang" data-go="1">Tentang</a>
+    <a href="#program" data-go="2">Program</a>
+    <a href="#jadual" data-go="3">Jadual</a>
+    <a href="#galeri" data-go="4">Galeri</a>
+    <a href="#wakaf" data-go="5">Wakaf</a>
+    <a href="#sumbang" data-go="6" class="give">Sumbang</a>
+    <a href="#hubungi" data-go="7">Hubungi</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Buka menu"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
 </header>
 
-<main id="top">
-<section class="hero">
-  <div class="wrap">
-    <img class="hero-logo" src="img/logo.png" alt="Logo Miftahul Jannah Dakwah Centre">
-    <h1>Miftahul Jannah Dakwah Centre</h1>
-    <p class="tag">Membuka jalan ilmu, membimbing langkah ke syurga</p>
-    <div class="cta">
-      <a class="btn btn-gd" href="#kuliah">Lihat jadual kuliah</a>
-      <a class="btn btn-ol" href="#wakaf">Wakaf &amp; sumbangan</a>
+<main>
+
+<!-- 1. UTAMA -->
+<section class="pg hero on" id="utama" style="--img:url(img/hero.jpg)" aria-label="Utama">
+  <div class="L">
+    <div class="foot">
+      <p>Membuka jalan ilmu, membimbing langkah ke syurga. Semua pengajian dan program disediakan secara percuma.</p>
+      <div class="row">
+        <a class="ln" href="#tentang" data-go="1">Kenali Miftahul Jannah</a>
+        <a class="ln" href="#jadual" data-go="3">Jadual kuliah</a>
+      </div>
     </div>
+  </div>
+  <div class="R">
+    <div class="slides" id="slides">
+      <img class="on" src="img/hero.jpg" alt="Kuliah di dewan Miftahul Jannah Dakwah Centre" data-c="Kuliah di dewan pusat">
+      <img src="img/bangunan.jpg" alt="Bangunan Miftahul Jannah Dakwah Centre" data-c="Pusat kami di Kg Guar">
+      <img src="img/majlis-2.jpg" alt="Majlis ilmu bersama masyarakat" data-c="Majlis ilmu bersama masyarakat">
+      <img src="img/junior-1.jpg" alt="Klinik Super Muslim Junior" data-c="Klinik Super Muslim Junior">
+      <img src="img/ukhuwah-3.jpg" alt="Jamuan dan ukhuwah" data-c="Ziarah, jamuan dan ukhuwah">
+    </div>
+    <div class="shade"></div>
     <div class="stats">
-      <div class="stat"><b>2014</b><span>Bermula di Shah Alam</span></div>
-      <div class="stat"><b>80–150</b><span>orang setiap kuliah umum</span></div>
-      <div class="stat"><b>300+</b><span>hadir Maulid &amp; hari kebesaran Islam</span></div>
-      <div class="stat"><b>Percuma</b><span>semua pengajian &amp; program</span></div>
+      <div><b>2014</b><span>Sejak</span></div>
+      <div><b>80–150</b><span>Setiap kuliah</span></div>
+      <div><b>Percuma</b><span>Semua program</span></div>
     </div>
+    <p class="cap" id="cap">Kuliah di dewan pusat</p>
   </div>
+  <div class="xt" aria-hidden="true">
+    <img class="mark" src="img/logo.png" alt="">
+    <div class="cp l"><div class="xt-in"><span class="sm">Dakwah Centre · Kg Guar, Alor Setar</span><span class="w w1">MIFTAHUL</span><span class="w w2">JANNAH</span></div></div>
+    <div class="cp r"><div class="xt-in"><span class="sm">Dakwah Centre · Kg Guar, Alor Setar</span><span class="w w1">MIFTAHUL</span><span class="w w2">JANNAH</span></div></div>
+  </div>
+  <h1 style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Miftahul Jannah Dakwah Centre</h1>
 </section>
 
-<section id="tentang" class="about">
-  <div class="wrap two">
-    <div class="rv">
-      <p class="eyebrow">Siapa kami</p>
-      <h2>Pusat dakwah untuk semua yang ingin belajar</h2>
-      <p class="lead">Kami menyampaikan ajaran Islam melalui ilmu, bimbingan dan khidmat kepada masyarakat.</p>
-      <p style="margin-top:14px">Kami terbuka kepada sesiapa sahaja yang mahu belajar tentang Islam, daripada yang baru mengenalinya hingga yang ingin mendalaminya.</p>
-      <div class="meaning"><p><i>Miftahul Jannah</i> bermaksud “kunci syurga”.</p></div>
-    </div>
-    <div class="about-img rv"><img src="img/bangunan.jpg" alt="Bangunan Miftahul Jannah Dakwah Centre di Kg Guar" loading="lazy"></div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="wrap">
-    <p class="eyebrow">Perjalanan kami</p>
-    <h2>Sejak 2014</h2>
-    <div class="tl rv">
-      <div><b>Februari 2014</b><span>Seksyen 20, Shah Alam</span><p>Ditubuhkan sebagai Akademi Al Quran Miftahul Jannah</p></div>
-      <div><b>2016</b><span>Kompleks Jelatek, Alor Setar</span><p>Berpindah ke Kedah</p></div>
-      <div><b>2018</b><span>Taman Rakyat, Alor Setar</span><p>Mula beroperasi di lokasi baharu</p></div>
-      <div><b>Oktober 2023</b><span>Kg Guar, Mukim Langgar</span><p>Dikenali sebagai Miftahul Jannah Dakwah Centre hingga kini</p></div>
-    </div>
-    <div class="rasmi rv">
-      <div>
-        <p class="eyebrow">Dirasmikan oleh Mufti Negeri Kedah</p>
-        <h3>S.S. Dato' Syeikh Fadzil bin Haji Awang</h3>
-        <p class="dt">5 Jun 2018 · 20 Ramadhan 1439H</p>
-        <p>Merasmikan Akademi Al Quran Miftahul Jannah di Kompleks Jelatek, Alor Setar.</p>
+<!-- 2. TENTANG -->
+<section class="pg" id="tentang" style="--img:url(img/bangunan.jpg)" aria-label="Tentang">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Siapa kami</p>
+      <h2 class="tt">Tentang</h2>
+      <div class="tabs" data-tabs>
+        <button class="on" data-t="kami">Kami</button><button data-t="visi">Visi &amp; misi</button><button data-t="cara">Pendekatan</button><button data-t="asas">Pengasas</button>
       </div>
-      <div class="pics3">
-        <img src="img/rasmi-1.jpg" alt="Majlis perasmian oleh Mufti Kedah" loading="lazy">
-        <img src="img/rasmi-2.jpg" alt="Menandatangani plak perasmian" loading="lazy">
-        <img src="img/rasmi-3.jpg" alt="Bergambar bersama tetamu perasmian" loading="lazy">
+      <div class="scroll">
+        <div class="pane on" data-p="kami">
+          <p class="lead">Pusat dakwah untuk semua yang ingin belajar. Kami menyampaikan ajaran Islam melalui ilmu, bimbingan dan khidmat kepada masyarakat.</p>
+          <p style="margin-top:12px;color:var(--stone)">Kami terbuka kepada sesiapa sahaja yang mahu belajar tentang Islam, daripada yang baru mengenalinya hingga yang ingin mendalaminya.</p>
+          <p class="meaning"><i>Miftahul Jannah</i> bermaksud “kunci syurga”.</p>
+        </div>
+        <div class="pane" data-p="visi">
+          <p class="visi">“Menjadi pusat dakwah yang dipercayai dalam melahirkan masyarakat yang berilmu, berakhlak dan saling membantu.”</p>
+          <ol class="misi">
+            <li><p><b>Menyampaikan ilmu</b><span>Ilmu Islam yang sahih, dalam bahasa yang mudah difahami</span></p></li>
+            <li><p><b>Membimbing amalan</b><span>Individu dan keluarga mengamalkan Islam setiap hari</span></p></li>
+            <li><p><b>Menyantuni saudara baru</b><span>Termasuk mereka yang ingin mengenali Islam</span></p></li>
+            <li><p><b>Membantu yang memerlukan</b><span>Melalui kerja kebajikan</span></p></li>
+            <li><p><b>Membina generasi muda</b><span>Yakin dengan agamanya dan berbakti kepada masyarakat</span></p></li>
+          </ol>
+        </div>
+        <div class="pane" data-p="cara">
+          <p class="lead">Dengan hikmah dan santun: mengajak dengan hikmah, nasihat yang baik dan perbincangan yang santun.</p>
+          <p class="quote">Berpandukan semangat Surah An-Nahl, ayat 125</p>
+          <div class="appr">
+            <div><span class="ico"><svg class="ic"><use href="#i-ear"/></svg></span><p><b>Mendengar dahulu</b><span>Kami memahami keadaan seseorang sebelum menasihati.</span></p></div>
+            <div><span class="ico"><svg class="ic"><use href="#i-steps"/></svg></span><p><b>Berperingkat</b><span>Kami mengajar sedikit demi sedikit, mengikut tahap pelajar.</span></p></div>
+            <div><span class="ico"><svg class="ic"><use href="#i-hand"/></svg></span><p><b>Menghormati</b><span>Kami menghargai latar belakang setiap orang yang datang.</span></p></div>
+          </div>
+        </div>
+        <div class="pane" data-p="asas">
+          <div class="fd">
+            <img src="img/pengasas.jpg" alt="Ustaz Muhammad Rasydan Hj Razali" loading="lazy">
+            <div>
+              <p class="eb" style="margin-bottom:4px">Pengasas dan pengerusi</p>
+              <h4>Ustaz Muhammad Rasydan Hj Razali</h4>
+              <p class="role">Mengasaskan Miftahul Jannah pada Februari 2014</p>
+              <p>Beliau juga pengerusi Pertubuhan Kebajikan Miftahul Jannah, yang berdaftar dengan Jabatan Pendaftaran Pertubuhan Malaysia (ROS).</p>
+              <div class="ros"><small>No. pendaftaran ROS</small><b>PPM-001-02-31082025</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="R">
+    <div class="ph"></div><div class="shade"></div>
+    <div class="box">
+      <div class="glass">
+        <h3>Perjalanan kami sejak 2014</h3>
+        <div class="tl">
+          <div><b>Februari 2014</b><span>Seksyen 20, Shah Alam</span><p>Ditubuhkan sebagai Akademi Al Quran Miftahul Jannah</p></div>
+          <div><b>2016</b><span>Kompleks Jelatek, Alor Setar</span><p>Berpindah ke Kedah</p></div>
+          <div><b>2018</b><span>Taman Rakyat, Alor Setar</span><p>Mula beroperasi di lokasi baharu</p></div>
+          <div><b>Oktober 2023</b><span>Kg Guar, Mukim Langgar</span><p>Dikenali sebagai Miftahul Jannah Dakwah Centre hingga kini</p></div>
+        </div>
+      </div>
+      <div class="glass rs">
+        <p><b>Dirasmikan oleh Mufti Negeri Kedah, S.S. Dato' Syeikh Fadzil bin Haji Awang</b>5 Jun 2018 · 20 Ramadhan 1439H, di Kompleks Jelatek, Alor Setar</p>
+        <div class="th">
+          <button data-lb="img/rasmi-1.jpg" aria-label="Lihat gambar perasmian 1"><img src="img/rasmi-1.jpg" alt="Majlis perasmian oleh Mufti Kedah" loading="lazy"></button>
+          <button data-lb="img/rasmi-2.jpg" aria-label="Lihat gambar perasmian 2"><img src="img/rasmi-2.jpg" alt="Menandatangani plak perasmian" loading="lazy"></button>
+          <button data-lb="img/rasmi-3.jpg" aria-label="Lihat gambar perasmian 3"><img src="img/rasmi-3.jpg" alt="Bergambar bersama tetamu perasmian" loading="lazy"></button>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="wrap vm">
-    <div class="visi rv">
-      <p class="eyebrow">Visi</p>
-      <p>Menjadi pusat dakwah yang dipercayai dalam melahirkan masyarakat yang berilmu, berakhlak dan saling membantu.</p>
+<!-- 3. PROGRAM -->
+<section class="pg" id="program" style="--img:url(img/junior-1.jpg)" aria-label="Program">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Lima bidang, semuanya percuma</p>
+      <h2 class="tt">Program</h2>
+      <div class="scroll">
+        <ul class="bd">
+          <li><span class="ico"><svg class="ic"><use href="#i-book"/></svg></span><p><b>Pendidikan</b><span>Kelas al-Quran, tajwid, fardu ain dan kuliah agama</span></p></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-lock"/></svg></span><p><b>Bimbingan</b><span>Sokongan kepada saudara baru dan sesi soal jawab agama</span></p></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-people"/></svg></span><p><b>Belia dan keluarga</b><span>Kem, bengkel dan aktiviti kekeluargaan</span></p></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-gift"/></svg></span><p><b>Kebajikan</b><span>Agihan bantuan, ziarah dan program Ramadan</span></p></li>
+          <li><span class="ico"><svg class="ic"><use href="#i-mic"/></svg></span><p><b>Dakwah umum</b><span>Ceramah, kandungan media sosial dan program komuniti</span></p></li>
+        </ul>
+        <p class="free">Setakat ini, semua pengajian, program dan aktiviti disediakan <b>secara percuma</b>.</p>
+      </div>
     </div>
-    <div class="rv">
-      <p class="eyebrow">Misi</p>
-      <div class="misi">
-        <div><span class="n">01</span><p><b>Menyampaikan ilmu</b><span>Ilmu Islam yang sahih, dalam bahasa yang mudah difahami</span></p></div>
-        <div><span class="n">02</span><p><b>Membimbing amalan</b><span>Individu dan keluarga mengamalkan Islam setiap hari</span></p></div>
-        <div><span class="n">03</span><p><b>Menyantuni saudara baru</b><span>Termasuk mereka yang ingin mengenali Islam</span></p></div>
-        <div><span class="n">04</span><p><b>Membantu yang memerlukan</b><span>Melalui kerja kebajikan</span></p></div>
-        <div><span class="n">05</span><p><b>Membina generasi muda</b><span>Yakin dengan agamanya dan berbakti kepada masyarakat</span></p></div>
+  </div>
+  <div class="R">
+    <div class="ph"></div><div class="shade"></div>
+    <div class="box">
+      <div class="two">
+        <div class="glass">
+          <h3>Kelas mingguan</h3>
+          <ul class="wl">
+            <li><b>Kelas Tahsin Al Quran Dewasa</b><span>Selasa &amp; Rabu</span></li>
+            <li><b>Pengajian Fardhu Ain</b><span>Rabu malam</span></li>
+            <li><b>Sesi Tahfiz Pelajar Asrama</b><span>Ahad hingga Khamis</span></li>
+          </ul>
+        </div>
+        <div class="gold">
+          <small>Setiap Jumaat</small>
+          <b>Port Makan Percuma</b>
+          <span>10.30 pagi hingga 1.30 petang</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section style="background:var(--cr2)">
-  <div class="wrap">
-    <p class="eyebrow">Pendekatan dakwah kami</p>
-    <h2>Dengan hikmah dan santun</h2>
-    <p class="lead">Mengajak dengan hikmah, nasihat yang baik dan perbincangan yang santun.</p>
-    <p class="quote">Berpandukan semangat Surah An-Nahl, ayat 125</p>
-    <div class="cards3">
-      <div class="card rv"><div class="ico"><svg class="ic"><use href="#i-ear"/></svg></div><h3>Mendengar dahulu</h3><p>Kami memahami keadaan seseorang sebelum menasihati.</p></div>
-      <div class="card rv"><div class="ico"><svg class="ic"><use href="#i-steps"/></svg></div><h3>Berperingkat</h3><p>Kami mengajar sedikit demi sedikit, mengikut tahap pelajar.</p></div>
-      <div class="card rv"><div class="ico"><svg class="ic"><use href="#i-hand"/></svg></div><h3>Menghormati</h3><p>Kami menghargai latar belakang setiap orang yang datang.</p></div>
+<!-- 4. JADUAL -->
+<section class="pg" id="jadual" style="--img:url(img/majlis-1.jpg)" aria-label="Jadual kuliah">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Kuliah Dhuha</p>
+      <h2 class="tt">Jadual</h2>
+      <p class="lead">Kuliah diadakan pada hari Jumaat, Ahad dan Isnin, mengikut giliran minggu dalam sebulan.</p>
+      <div class="wk" id="wk" role="tablist" aria-label="Pilih minggu">
+        <button class="on" data-w="0">Minggu 1</button><button data-w="1">Minggu 2</button><button data-w="2">Minggu 3</button><button data-w="3">Minggu 4</button>
+      </div>
+      <div class="nums">
+        <div><b>80–150</b><span>orang mengikuti kuliah umum</span></div>
+        <div><b>300+</b><span>orang hadir ke Majlis Maulid dan majlis hari kebesaran Islam</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="R">
+    <div class="ph"></div><div class="shade" style="background:rgba(20,16,13,.45)"></div>
+    <div class="box days" id="days" aria-live="polite">
+      <div class="glass day"><span class="d">Jumaat</span><p><b>Irsyadul Jawiyyin Ila Sabilil Ulama' Amilin</b><span>Ustaz Rasydan Hj Razali</span></p></div>
+      <div class="glass day"><span class="d">Ahad</span><p><b>Tafsir Nurul Ihsan</b><span>Ustaz Rasydan Hj Razali</span></p></div>
+      <div class="glass day"><span class="d">Isnin</span><p><b>40 Hadis Akhir Zaman</b><span>Tuan Guru Syeikh Muhd Zainul Asri Hj Mohd Romli</span></p></div>
     </div>
   </div>
 </section>
 
-<section id="program">
-  <div class="wrap">
-    <p class="eyebrow">Program</p>
-    <h2>Lima bidang, semuanya percuma</h2>
-    <div class="bidang">
-      <div class="bd rv"><svg class="ic ico"><use href="#i-book"/></svg><h3>Pendidikan</h3><p>Kelas al-Quran, tajwid, fardu ain dan kuliah agama</p></div>
-      <div class="bd rv"><svg class="ic ico"><use href="#i-heart"/></svg><h3>Bimbingan</h3><p>Sokongan kepada saudara baru dan sesi soal jawab agama</p></div>
-      <div class="bd rv"><svg class="ic ico"><use href="#i-people"/></svg><h3>Belia dan keluarga</h3><p>Kem, bengkel dan aktiviti kekeluargaan</p></div>
-      <div class="bd rv"><svg class="ic ico"><use href="#i-gift"/></svg><h3>Kebajikan</h3><p>Agihan bantuan, ziarah dan program Ramadan</p></div>
-      <div class="bd rv"><svg class="ic ico"><use href="#i-mic"/></svg><h3>Dakwah umum</h3><p>Ceramah, kandungan media sosial dan program komuniti</p></div>
-    </div>
-    <p class="free">Setakat ini, semua pengajian, program dan aktiviti disediakan <b>secara percuma</b>.</p>
-  </div>
-</section>
-
-<section id="kuliah" style="background:var(--cr2)">
-  <div class="wrap">
-    <p class="eyebrow">Jadual</p>
-    <h2>Kuliah Dhuha mengikut minggu</h2>
-    <p class="lead">Kuliah diadakan pada hari Jumaat, Ahad dan Isnin, mengikut giliran minggu dalam sebulan.</p>
-    <div class="tabs" id="tabs" role="tablist">
-      <button class="on" data-w="1">Minggu 1</button><button data-w="2">Minggu 2</button><button data-w="3">Minggu 3</button><button data-w="4">Minggu 4</button>
-    </div>
-    <table class="ktable" id="ktable">
-      <thead><tr><th>Minggu</th><th>Jumaat</th><th>Ahad</th><th>Isnin</th></tr></thead>
-      <tbody>
-        <tr class="on" data-w="1"><td>1</td>
-          <td data-d="Jumaat"><b>Irsyadul Jawiyyin Ila Sabilil Ulama' Amilin</b><span>Ustaz Rasydan Hj Razali</span></td>
-          <td data-d="Ahad"><b>Tafsir Nurul Ihsan</b><span>Ustaz Rasydan Hj Razali</span></td>
-          <td data-d="Isnin"><b>40 Hadis Akhir Zaman</b><span>Tuan Guru Syeikh Muhd Zainul Asri Hj Mohd Romli</span></td></tr>
-        <tr data-w="2"><td>2</td>
-          <td data-d="Jumaat"><b>40 Hadis Perkara Ghaib &amp; Ajaib</b><span>Ustaz Shah Shanmugam</span></td>
-          <td data-d="Ahad"><b>Penawar Bagi Hati</b><span>Ustaz Naim Annuar</span></td>
-          <td data-d="Isnin"><b>Sullamut Taufiq</b><span>Habib Muhammad Al Mahdaly</span></td></tr>
-        <tr data-w="3"><td>3</td>
-          <td data-d="Jumaat"><b>40 Cerita Menarik Dari Al Quran</b><span>Ustaz Abdullah Al Amin</span></td>
-          <td data-d="Ahad"><b>Fiqh Mazhab Syafie</b><span>Ustaz Rasydan Hj Razali</span></td>
-          <td data-d="Isnin"><b>40 Hadis Akhir Zaman</b><span>Tuan Guru Syeikh Muhd Zainul Asri Hj Mohd Romli</span></td></tr>
-        <tr data-w="4"><td>4</td>
-          <td data-d="Jumaat"><b>50 Adab Dalam 50 Keadaan</b><span>Habib Adam Bafageh</span></td>
-          <td data-d="Ahad"><b>Sirah Nurul Yaqin</b><span>Ustaz Amidi Muhd Zainul Asri</span></td>
-          <td data-d="Isnin"><b>Sullamut Taufiq</b><span>Habib Muhammad Al Mahdaly</span></td></tr>
-      </tbody>
-    </table>
-    <div class="weekly">
-      <div class="wk rv">
-        <h3>Kelas mingguan</h3>
-        <ul>
-          <li><b>Kelas Tahsin Al Quran Dewasa</b><span>Selasa &amp; Rabu</span></li>
-          <li><b>Pengajian Fardhu Ain</b><span>Rabu malam</span></li>
-          <li><b>Sesi Tahfiz Pelajar Asrama</b><span>Ahad hingga Khamis</span></li>
+<!-- 5. GALERI -->
+<section class="pg" id="galeri" style="--img:url(img/majlis-2.jpg)" aria-label="Galeri">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Aktiviti bersama masyarakat</p>
+      <h2 class="tt">Galeri</h2>
+      <div class="scroll">
+        <ul class="alb" id="alb">
+          <li><button class="on" data-a="0"><span class="n">01</span><span><b>Majlis ilmu bersama masyarakat</b><span class="s">Pengajian di dewan pusat, bersama tetamu</span></span></button></li>
+          <li><button data-a="1"><span class="n">02</span><span><b>Klinik Super Muslim Junior</b><span class="s">Program kanak-kanak: klinik solat, klinik azan dan akhlak mulia</span></span></button></li>
+          <li><button data-a="2"><span class="n">03</span><span><b>Ziarah, jamuan dan ukhuwah</b><span class="s">Menyambut tetamu dan makan bersama</span></span></button></li>
+          <li><button data-a="3"><span class="n">04</span><span><b>Perasmian 2018</b><span class="s">Oleh Mufti Negeri Kedah di Kompleks Jelatek</span></span></button></li>
         </ul>
       </div>
-      <div class="port rv">
-        <p class="eyebrow" style="color:var(--g)">Setiap Jumaat</p>
-        <h3>Port Makan Percuma</h3>
-        <p>10.30 pagi hingga 1.30 petang</p>
-      </div>
     </div>
-    <div class="nums">
-      <div class="num rv"><b>80–150</b><p>orang mengikuti kuliah umum</p></div>
-      <div class="num rv"><b>300+</b><p>orang hadir ke Majlis Maulid dan majlis hari kebesaran Islam</p></div>
+  </div>
+  <div class="R gal">
+    <div class="gv" id="gv" role="button" aria-label="Besarkan gambar"><img src="img/majlis-1.jpg" alt="Pengajian di dewan pusat"></div>
+    <div class="shade"></div>
+    <div class="box">
+      <p class="gcap" id="gcap"><small>Majlis ilmu bersama masyarakat</small>Pengajian di dewan pusat</p>
+      <div class="gth" id="gth"></div>
     </div>
   </div>
 </section>
 
-<section id="galeri">
-  <div class="wrap">
-    <p class="eyebrow">Galeri</p>
-    <h2>Aktiviti bersama masyarakat</h2>
-    <div class="gal">
-      <div class="rv">
-        <h3>Majlis ilmu bersama masyarakat</h3>
-        <div class="grid3">
-          <figure><img src="img/majlis-1.jpg" alt="" loading="lazy"><figcaption>Pengajian di dewan pusat</figcaption></figure>
-          <figure><img src="img/majlis-2.jpg" alt="" loading="lazy"><figcaption>Peserta lelaki, wanita dan kanak-kanak</figcaption></figure>
-          <figure><img src="img/majlis-3.jpg" alt="" loading="lazy"><figcaption>Majlis bersama tetamu</figcaption></figure>
-        </div>
-      </div>
-      <div class="rv">
-        <h3>Klinik Super Muslim Junior</h3>
-        <p class="sub">Program kanak-kanak yang merangkumi klinik solat, klinik azan dan akhlak mulia</p>
-        <div class="grid3">
-          <figure><img src="img/junior-1.jpg" alt="" loading="lazy"><figcaption>Belajar tentang wuduk</figcaption></figure>
-          <figure><img src="img/junior-2.jpg" alt="" loading="lazy"><figcaption>Sesi soal jawab</figcaption></figure>
-          <figure><img src="img/junior-3.jpg" alt="" loading="lazy"><figcaption>Penyampaian sijil penyertaan</figcaption></figure>
-        </div>
-      </div>
-      <div class="rv">
-        <h3>Ziarah, jamuan dan ukhuwah</h3>
-        <div class="grid3">
-          <figure><img src="img/ukhuwah-1.jpg" alt="" loading="lazy"><figcaption>Menyambut tetamu</figcaption></figure>
-          <figure><img src="img/ukhuwah-2.jpg" alt="" loading="lazy"><figcaption>Jamuan masyarakat</figcaption></figure>
-          <figure><img src="img/ukhuwah-3.jpg" alt="" loading="lazy"><figcaption>Makan bersama</figcaption></figure>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="dark">
-  <div class="wrap founder">
-    <img class="rv" src="img/pengasas.jpg" alt="Ustaz Muhammad Rasydan Hj Razali" loading="lazy">
-    <div class="rv">
-      <p class="eyebrow">Pengasas dan pengerusi</p>
-      <h2>Ustaz Muhammad Rasydan Hj Razali</h2>
-      <p class="role">Mengasaskan Miftahul Jannah pada Februari 2014</p>
-      <p>Beliau juga pengerusi Pertubuhan Kebajikan Miftahul Jannah, yang berdaftar dengan Jabatan Pendaftaran Pertubuhan Malaysia (ROS).</p>
-      <div class="ros"><small>No. pendaftaran ROS</small><b>PPM-001-02-31082025</b></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="eyebrow">Sokong sambil membeli</p>
-    <h2>Perniagaan yang membantu pembangunan MJDC</h2>
-    <div class="biz">
-      <div class="bz rv"><div class="im"><img src="img/perfume.jpg" alt="Perfume Haruman" loading="lazy"></div><div class="bd2"><h3>Perfume Haruman</h3><p>Saiz 10 ml, tujuh pilihan: Candy, Rawdah, Mecca, Citrus, In Love, Eve dan d'Lux.</p></div></div>
-      <div class="bz rv"><div class="im"><img src="img/fateh.jpg" alt="Fateh Crispy Station" loading="lazy" style="object-fit:contain;background:#B80F0A"></div><div class="bd2"><h3>Fateh Crispy Station</h3><p>Kafe berkonsep dengan menu Ayam Crispy Rahmah.</p><a class="wa" href="https://wa.me/60197479226" target="_blank" rel="noopener">WhatsApp 019-747 9226 →</a></div></div>
-      <div class="bz rv"><div class="im"><svg style="width:64px;height:64px"><use href="#i-book"/></svg></div><div class="bd2"><h3>Buku dan e-book</h3><p>Bacaan bercetak dan digital.</p></div></div>
-      <div class="bz rv"><div class="im"><svg style="width:64px;height:64px"><use href="#i-snow"/></svg></div><div class="bd2"><h3>Makanan frozen</h3><p>Makanan sejuk beku.</p></div></div>
-    </div>
-    <p class="support">Setiap pembelian turut menyokong pembangunan pusat.</p>
-  </div>
-</section>
-
-<section id="wakaf" style="background:var(--cr2)">
-  <div class="wrap">
-    <p class="eyebrow">Keperluan pembangunan terkini</p>
-    <h2>Bersama membangunkan MJDC</h2>
-    <p class="lead">Kami mengalu-alukan dermawan yang sudi memberikan sokongan kewangan atau membantu melalui aktiviti.</p>
-    <div class="needs">
-      <div class="need rv">
-        <h3>Pembinaan</h3>
+<!-- 6. WAKAF -->
+<section class="pg" id="wakaf" style="--img:url(img/rumah-rehat.jpg)" aria-label="Wakaf">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Keperluan pembangunan terkini</p>
+      <h2 class="tt">Wakaf</h2>
+      <div class="scroll need">
+        <p class="lead">Kami mengalu-alukan dermawan yang sudi memberikan sokongan kewangan atau membantu melalui aktiviti.</p>
+        <h4>Pembinaan</h4>
         <ul>
           <li><span>Rumah rehat tetamu, 2 unit</span><b>RM90,000</b></li>
           <li><span>Pondok rehat, 2 unit</span><b>RM24,000</b></li>
           <li><span>Tandas tambahan</span><b>RM16,000</b></li>
         </ul>
         <p class="tot">Jumlah untuk pembinaan: RM130,000</p>
-      </div>
-      <div class="need rv">
-        <h3>Perbelanjaan setiap bulan</h3>
+        <h4>Perbelanjaan setiap bulan</h4>
         <ul>
           <li><span>Bil utiliti, jamuan makanan dan saguhati guru mengajar</span><b>RM25,000</b></li>
         </ul>
+        <p class="asof">Maklumat setakat Januari 2027.</p>
       </div>
     </div>
-    <h3 style="margin-top:46px;font-size:26px">Dua wakaf yang sedang dibuka</h3>
-    <div class="wakaf">
-      <div class="wf rv"><img src="img/rumah-rehat.jpg" alt="Lakaran Rumah Rehat" loading="lazy"><div class="in"><h3>Rumah Rehat, 2 unit</h3><p class="price">RM90,000</p><p>Penginapan untuk alim ulama, asatizah dan tetamu kehormat.</p></div></div>
-      <div class="wf rv"><img src="img/pondok-rehat.jpg" alt="Lakaran Pondok Rehat" loading="lazy"><div class="in"><h3>Pondok Rehat, 2 unit</h3><p class="price">RM24,000</p><p>RM12,000 seunit.</p><p class="tgt">Sasaran <b>480 pewakaf × RM50</b>, untuk disiapkan sebelum Ramadhan 1448H.</p></div></div>
+  </div>
+  <div class="R">
+    <div class="ph" style="filter:blur(3px) brightness(.8)"></div><div class="shade" style="background:rgba(20,16,13,.5)"></div>
+    <div class="box">
+      <div class="glass" style="padding:12px 18px"><h3 style="margin:0">Dua wakaf yang sedang dibuka</h3></div>
+      <div class="wf2">
+        <div class="wf"><img src="img/rumah-rehat.jpg" alt="Lakaran Rumah Rehat" loading="lazy"><div class="c"><h5>Rumah Rehat, 2 unit</h5><p class="pr">RM90,000</p><p>Penginapan untuk alim ulama, asatizah dan tetamu kehormat.</p></div></div>
+        <div class="wf"><img src="img/pondok-rehat.jpg" alt="Lakaran Pondok Rehat" loading="lazy"><div class="c"><h5>Pondok Rehat, 2 unit</h5><p class="pr">RM24,000</p><p>RM12,000 seunit.</p><p class="tg">Sasaran <b>480 pewakaf × RM50</b>, untuk disiapkan sebelum Ramadhan 1448H.</p></div></div>
+      </div>
+      <div><a class="btn btn-b" href="#sumbang" data-go="6" style="background:var(--gold);color:var(--ink)">Cara menyumbang →</a></div>
     </div>
-    <p class="asof">Maklumat setakat Januari 2027.</p>
   </div>
 </section>
 
-<section id="sumbang" class="dark">
-  <div class="wrap">
-    <p class="eyebrow">Wakaf &amp; sumbangan</p>
-    <h2>Cara menyumbang</h2>
-    <div class="give">
-      <div class="accs">
-        <div class="acc rv"><div><small>Maybank</small><b>552095727936</b><span>Pertubuhan Kebajikan Miftahul Jannah</span></div><button class="copy" data-c="552095727936">Salin</button></div>
-        <div class="acc rv"><div><small>CIMB</small><b>8604301290</b><span>Pusat Pengajian Miftahul Jannah AMJ</span></div><button class="copy" data-c="8604301290">Salin</button></div>
+<!-- 7. SUMBANG -->
+<section class="pg" id="sumbang" style="--img:url(img/ukhuwah-2.jpg)" aria-label="Sumbang">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Wakaf &amp; sumbangan</p>
+      <h2 class="tt">Sumbang</h2>
+      <div class="scroll">
+        <div class="acc"><div><small>Maybank</small><b>552095727936</b><span>Pertubuhan Kebajikan Miftahul Jannah</span></div><button class="copy" data-c="552095727936">Salin</button></div>
+        <div class="acc"><div><small>CIMB</small><b>8604301290</b><span>Pusat Pengajian Miftahul Jannah AMJ</span></div><button class="copy" data-c="8604301290">Salin</button></div>
         <p class="amj">AMJ ialah singkatan bagi Akademi Miftahul Jannah, akaun asal madrasah sebelum pertubuhan berdaftar dengan ROS.</p>
+        <p style="margin:16px 0 10px;color:var(--stone)">Selepas berwakaf, maklumkan melalui WhatsApp untuk rekod.</p>
+        <a class="btn btn-b" href="https://wa.me/60135539226?text=Assalamualaikum%2C%20saya%20telah%20berwakaf%20untuk%20MJDC." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp 013-553 9226</a>
       </div>
-      <div class="qr rv"><img src="img/duitnow-qr.png" alt="DuitNow QR ke akaun CIMB" loading="lazy"><b>Imbas untuk menyumbang</b><span>DuitNow QR ke akaun CIMB</span></div>
     </div>
-    <div class="after">
-      <p>Selepas berwakaf, maklumkan melalui WhatsApp untuk rekod.</p>
-      <a class="btn btn-gd" href="https://wa.me/60135539226?text=Assalamualaikum%2C%20saya%20telah%20berwakaf%20untuk%20MJDC." target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp 013-553 9226</a>
+  </div>
+  <div class="R">
+    <div class="ph"></div><div class="shade" style="background:linear-gradient(180deg,rgba(20,16,13,.45),rgba(20,16,13,.75))"></div>
+    <div class="box">
+      <div class="qrw"><img src="img/duitnow-qr.png" alt="DuitNow QR ke akaun CIMB" loading="lazy"><p><b>Imbas untuk menyumbang</b><span>DuitNow QR ke akaun CIMB</span></p></div>
+      <div class="glass">
+        <h3>Sokong sambil membeli</h3>
+        <div class="biz">
+          <div><b>Perfume Haruman</b>10 ml: Candy, Rawdah, Mecca, Citrus, In Love, Eve, d'Lux</div>
+          <div><b>Fateh Crispy Station</b>Kafe menu Ayam Crispy Rahmah · <a href="https://wa.me/60197479226" target="_blank" rel="noopener">019-747 9226</a></div>
+          <div><b>Buku dan e-book</b>Bacaan bercetak dan digital</div>
+          <div><b>Makanan frozen</b>Makanan sejuk beku</div>
+        </div>
+        <p style="font-size:13px;opacity:.8;margin-top:10px">Setiap pembelian turut menyokong pembangunan pusat.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="hubungi">
-  <div class="wrap contact">
-    <div class="cinfo rv">
-      <p class="eyebrow">Jom sertai kami</p>
-      <h2>Datang, belajar, berbakti</h2>
-      <p class="lead">Sertai kelas, jadi sukarelawan, anjurkan program bersama atau datang sekadar untuk bertanya.</p>
-      <div class="ci"><div class="ico"><svg class="ic"><use href="#i-pin"/></svg></div><div><small>Alamat</small><p>Lot 516, Kg Guar, Mukim Langgar,<br>06500 Alor Setar, Kedah</p></div></div>
-      <div class="ci"><div class="ico"><svg class="ic"><use href="#i-phone"/></svg></div><div><small>Telefon</small><p><a href="tel:+60135539226" style="text-decoration:none">013-553 9226</a> (Ustazah Shuhaila)</p></div></div>
+<!-- 8. HUBUNGI -->
+<section class="pg" id="hubungi" style="--img:url(img/bangunan.jpg)" aria-label="Hubungi">
+  <div class="L">
+    <div class="in">
+      <p class="eb">Jom sertai kami</p>
+      <h2 class="tt">Hubungi</h2>
+      <p class="lead">Datang, belajar, berbakti. Sertai kelas, jadi sukarelawan, anjurkan program bersama atau datang sekadar untuk bertanya.</p>
+      <div class="ci"><span class="ico"><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Alamat</small><p>Lot 516, Kg Guar, Mukim Langgar, 06500 Alor Setar, Kedah</p></div></div>
+      <div class="ci"><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><small>Telefon</small><p><a href="tel:+60135539226">013-553 9226</a> (Ustazah Shuhaila)</p></div></div>
       <div class="join">
-        <a class="btn btn-g" href="https://wa.me/60135539226" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp kami</a>
-        <a class="btn btn-gd" href="https://www.google.com/maps/search/?api=1&query=Miftahul+Jannah+Dakwah+Centre+Kg+Guar+Langgar+Alor+Setar" target="_blank" rel="noopener">Buka Google Maps</a>
+        <a class="btn btn-b" href="https://wa.me/60135539226" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg>WhatsApp kami</a>
+        <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Miftahul+Jannah+Dakwah+Centre+Kg+Guar+Langgar+Alor+Setar" target="_blank" rel="noopener">Buka Google Maps</a>
+      </div>
+      <div class="foot2">
+        Pertubuhan Kebajikan Miftahul Jannah · ROS PPM-001-02-31082025<br>
+        © <span id="yr">2027</span> Miftahul Jannah Dakwah Centre · Laman web oleh <a href="https://wa.me/601176222443" target="_blank" rel="noopener">Zuryo Multimedia</a> · 011-7622 2443
       </div>
     </div>
-    <div class="map rv"><iframe title="Peta Miftahul Jannah Dakwah Centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Kampung+Guar,+Langgar,+06500+Alor+Setar,+Kedah&z=14&output=embed"></iframe></div>
+  </div>
+  <div class="R">
+    <div class="map"><iframe title="Peta Miftahul Jannah Dakwah Centre" referrerpolicy="no-referrer-when-downgrade" data-src="https://maps.google.com/maps?q=Kampung+Guar,+Langgar,+06500+Alor+Setar,+Kedah&amp;z=14&amp;output=embed"></iframe></div>
   </div>
 </section>
+
 </main>
 
-<footer>
-  <div class="wrap">
-    <div class="row">
-      <div>
-        <a class="brand" href="#top"><img src="img/logo.png" alt="" width="36" height="40"><b>Miftahul Jannah<small>Dakwah Centre</small></b></a>
-        <p style="margin-top:12px;max-width:380px">Pertubuhan Kebajikan Miftahul Jannah · ROS PPM-001-02-31082025</p>
-      </div>
-      <div class="fl">
-        <a href="#tentang">Tentang</a><a href="#program">Program</a><a href="#kuliah">Jadual Kuliah</a><a href="#wakaf">Wakaf</a><a href="#hubungi">Hubungi</a>
-      </div>
-    </div>
-    <div class="bot">
-      <span>© <span id="yr">2027</span> Miftahul Jannah Dakwah Centre. Kg Guar, Mukim Langgar, Alor Setar, Kedah.</span>
-      <span>Laman web oleh <a href="https://wa.me/601176222443" target="_blank" rel="noopener">Zuryo Multimedia</a> · 011-7622 2443</span>
-    </div>
-  </div>
-</footer>
+<div class="dots" id="dots" aria-label="Pilih page"></div>
+<div class="ctrl">
+  <a class="wa" href="https://wa.me/60135539226" target="_blank" rel="noopener" aria-label="WhatsApp MJDC"><svg><use href="#i-wa"/></svg></a>
+  <span class="ct" id="ct"><b>01</b> / 08</span>
+  <button class="ar" id="prev" aria-label="Page sebelum"><svg class="ic"><use href="#i-l"/></svg></button>
+  <button class="ar" id="next" aria-label="Page seterusnya"><svg class="ic"><use href="#i-r"/></svg></button>
+</div>
 
-<a class="fab" href="https://wa.me/60135539226" target="_blank" rel="noopener" aria-label="WhatsApp MJDC"><svg><use href="#i-wa"/></svg></a>
+</div>
+
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
 (function(){
-  var nav=document.getElementById('nav'), links=document.getElementById('links');
-  function onScroll(){ nav.classList.toggle('solid', window.scrollY>40 || links.classList.contains('open')); }
-  window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
-  document.getElementById('burger').onclick=function(){ links.classList.toggle('open'); onScroll(); };
-  links.addEventListener('click', function(e){ if(e.target.tagName==='A'){ links.classList.remove('open'); onScroll(); } });
-  // tab minggu (phone)
-  var tabs=document.getElementById('tabs'), rows=document.querySelectorAll('#ktable tbody tr');
-  tabs.addEventListener('click', function(e){ var w=e.target.dataset.w; if(!w) return;
-    tabs.querySelectorAll('button').forEach(function(b){ b.classList.toggle('on', b.dataset.w===w); });
-    rows.forEach(function(r){ r.classList.toggle('on', r.dataset.w===w); }); });
+  var app=document.getElementById('app'), pages=[].slice.call(document.querySelectorAll('.pg')),
+      ids=pages.map(function(p){return p.id;}), n=pages.length, cur=0,
+      menu=document.getElementById('menu'), dots=document.getElementById('dots'),
+      ct=document.getElementById('ct'), prev=document.getElementById('prev'), next=document.getElementById('next'),
+      mob=window.matchMedia('(max-width:860px)');
+  var names=['Utama','Tentang','Program','Jadual','Galeri','Wakaf','Sumbang','Hubungi'];
+  pages.forEach(function(p,i){ var b=document.createElement('button'); b.setAttribute('aria-label',names[i]); b.onclick=function(){go(i);}; dots.appendChild(b); });
+  var dotBtns=[].slice.call(dots.children), links=[].slice.call(menu.querySelectorAll('a'));
+  function pad(x){return (x<10?'0':'')+x;}
+  function go(i,first){
+    if(i<0||i>=n) return;
+    if(i!==cur||first){
+      pages[cur].classList.remove('on'); cur=i; pages[i].classList.add('on'); pages[i].scrollTop=0;
+    }
+    app.classList.toggle('light', i>0);
+    dotBtns.forEach(function(b,k){b.classList.toggle('on',k===i);});
+    links.forEach(function(a){a.classList.toggle('on', +a.dataset.go===i);});
+    ct.innerHTML='<b>'+pad(i+1)+'</b> / '+pad(n);
+    prev.disabled=i===0; next.disabled=i===n-1;
+    menu.classList.remove('open');
+    if(!first) history.replaceState(null,'', i? '#'+ids[i] : location.pathname+location.search);
+    if(ids[i]==='hubungi'){ var f=document.querySelector('.map iframe'); if(f&&!f.src) f.src=f.dataset.src; }
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-go]'); if(!a) return; e.preventDefault(); go(+a.dataset.go);
+  });
+  prev.onclick=function(){go(cur-1);}; next.onclick=function(){go(cur+1);};
+  document.getElementById('burger').onclick=function(){menu.classList.toggle('open');};
+  window.addEventListener('hashchange',function(){ var k=ids.indexOf(location.hash.slice(1)); go(k<0?0:k); });
+
+  // roda tetikus: tukar page bila kandungan tak boleh scroll lagi
+  var lockT=0;
+  function scroller(el,dir){
+    while(el&&el!==document.body){
+      if(el.classList&&el.classList.contains('pg')&&!mob.matches) return null;
+      var s=getComputedStyle(el);
+      if(/(auto|scroll)/.test(s.overflowY)&&el.scrollHeight>el.clientHeight+2){
+        if(dir>0? el.scrollTop+el.clientHeight<el.scrollHeight-2 : el.scrollTop>2) return el;
+      }
+      el=el.parentElement;
+    }
+    return null;
+  }
+  window.addEventListener('wheel',function(e){
+    if(mob.matches||document.getElementById('lb').classList.contains('on')) return;
+    var d=e.deltaY; if(Math.abs(d)<Math.abs(e.deltaX)) d=e.deltaX;
+    if(Math.abs(d)<8) return;
+    if(scroller(e.target,d)) return;
+    var now=Date.now(); if(now<lockT) return;
+    lockT=now+1100; go(cur+(d>0?1:-1));
+  },{passive:true});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') document.getElementById('lb').classList.remove('on');
+    if(/INPUT|TEXTAREA/.test(document.activeElement.tagName)) return;
+    if(e.key==='ArrowRight'||e.key==='PageDown'||(!mob.matches&&e.key==='ArrowDown')) {go(cur+1);}
+    if(e.key==='ArrowLeft'||e.key==='PageUp'||(!mob.matches&&e.key==='ArrowUp')) {go(cur-1);}
+  });
+  // leret kiri/kanan (phone & tablet)
+  var sx=0,sy=0,st=0;
+  app.addEventListener('touchstart',function(e){var t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();},{passive:true});
+  app.addEventListener('touchend',function(e){
+    var t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
+    if(Date.now()-st<700&&Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5&&!e.target.closest('.gth,.th,.wk,.tabs')) go(cur+(dx<0?1:-1));
+  },{passive:true});
+
+  // slide gambar utama
+  var sl=[].slice.call(document.querySelectorAll('#slides img')), si=0, cap=document.getElementById('cap');
+  setInterval(function(){ if(cur!==0||document.hidden) return; sl[si].classList.remove('on'); si=(si+1)%sl.length; sl[si].classList.add('on'); cap.textContent=sl[si].dataset.c; },5500);
+
+  // tab dalam page
+  document.querySelectorAll('[data-tabs]').forEach(function(tb){
+    var pg=tb.closest('.pg');
+    tb.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return;
+      tb.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+      pg.querySelectorAll('.pane').forEach(function(p){p.classList.toggle('on',p.dataset.p===b.dataset.t);}); });
+  });
+
+  // jadual ikut minggu
+  var W=[
+    [["Irsyadul Jawiyyin Ila Sabilil Ulama' Amilin","Ustaz Rasydan Hj Razali"],["Tafsir Nurul Ihsan","Ustaz Rasydan Hj Razali"],["40 Hadis Akhir Zaman","Tuan Guru Syeikh Muhd Zainul Asri Hj Mohd Romli"]],
+    [["40 Hadis Perkara Ghaib & Ajaib","Ustaz Shah Shanmugam"],["Penawar Bagi Hati","Ustaz Naim Annuar"],["Sullamut Taufiq","Habib Muhammad Al Mahdaly"]],
+    [["40 Cerita Menarik Dari Al Quran","Ustaz Abdullah Al Amin"],["Fiqh Mazhab Syafie","Ustaz Rasydan Hj Razali"],["40 Hadis Akhir Zaman","Tuan Guru Syeikh Muhd Zainul Asri Hj Mohd Romli"]],
+    [["50 Adab Dalam 50 Keadaan","Habib Adam Bafageh"],["Sirah Nurul Yaqin","Ustaz Amidi Muhd Zainul Asri"],["Sullamut Taufiq","Habib Muhammad Al Mahdaly"]]
+  ];
+  var wk=document.getElementById('wk'), days=[].slice.call(document.querySelectorAll('#days .day'));
+  wk.addEventListener('click',function(e){ var b=e.target.closest('button'); if(!b) return; var w=+b.dataset.w;
+    wk.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b);});
+    days.forEach(function(d,k){ d.querySelector('b').textContent=W[w][k][0]; d.querySelector('p span').textContent=W[w][k][1];
+      d.style.animation='none'; d.offsetWidth; d.style.animation='fade .45s'; }); });
+
+  // galeri
+  var A=[
+    ['Majlis ilmu bersama masyarakat',[['majlis-1','Pengajian di dewan pusat'],['majlis-2','Peserta lelaki, wanita dan kanak-kanak'],['majlis-3','Majlis bersama tetamu']]],
+    ['Klinik Super Muslim Junior',[['junior-1','Belajar tentang wuduk'],['junior-2','Sesi soal jawab'],['junior-3','Penyampaian sijil penyertaan']]],
+    ['Ziarah, jamuan dan ukhuwah',[['ukhuwah-1','Menyambut tetamu'],['ukhuwah-2','Jamuan masyarakat'],['ukhuwah-3','Makan bersama']]],
+    ['Perasmian 2018',[['rasmi-1','Majlis perasmian oleh Mufti Kedah'],['rasmi-2','Menandatangani plak perasmian'],['rasmi-3','Bergambar bersama tetamu perasmian']]]
+  ];
+  var alb=document.getElementById('alb'), gv=document.getElementById('gv'), gcap=document.getElementById('gcap'), gth=document.getElementById('gth'), ga=0;
+  function show(a,k){ var it=A[a][1][k]; gv.innerHTML='<img src="img/'+it[0]+'.jpg" alt="'+it[1]+'">';
+    gcap.innerHTML='<small>'+A[a][0]+'</small>'+it[1];
+    [].forEach.call(gth.children,function(b,j){b.classList.toggle('on',j===k);}); }
+  function album(a){ ga=a; gth.innerHTML='';
+    A[a][1].forEach(function(it,k){ var b=document.createElement('button'); b.setAttribute('aria-label',it[1]); b.innerHTML='<img src="img/'+it[0]+'.jpg" alt="" loading="lazy">'; b.onclick=function(){show(a,k);}; gth.appendChild(b); });
+    alb.querySelectorAll('button').forEach(function(b){b.classList.toggle('on',+b.dataset.a===a);});
+    show(a,0); }
+  alb.addEventListener('click',function(e){ var b=e.target.closest('button'); if(b) album(+b.dataset.a); });
+  album(0);
+
+  // gambar besar
+  var lb=document.getElementById('lb'), li=lb.querySelector('img');
+  function open(src,alt){ li.src=src; li.alt=alt||''; lb.classList.add('on'); }
+  gv.onclick=function(){ var i=gv.querySelector('img'); open(i.src,i.alt); };
+  document.querySelectorAll('[data-lb]').forEach(function(b){ b.onclick=function(){ open(b.dataset.lb, b.querySelector('img').alt); }; });
+  lb.onclick=function(){ lb.classList.remove('on'); };
+
   // salin no akaun
   document.querySelectorAll('.copy').forEach(function(b){ b.onclick=function(){
     var t=b.dataset.c, done=function(){ b.textContent='Disalin ✓'; setTimeout(function(){ b.textContent='Salin'; },1800); };
     if(navigator.clipboard) navigator.clipboard.writeText(t).then(done,function(){}); else { var i=document.createElement('input'); i.value=t; document.body.appendChild(i); i.select(); try{document.execCommand('copy');done();}catch(_){} i.remove(); } }; });
-  // galeri besar
-  var lb=document.getElementById('lb'), li=lb.querySelector('img');
-  document.querySelectorAll('.grid3 figure').forEach(function(f){ f.onclick=function(){ li.src=f.querySelector('img').src; li.alt=f.textContent.trim(); lb.classList.add('on'); }; });
-  lb.onclick=function(){ lb.classList.remove('on'); };
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape') lb.classList.remove('on'); });
-  // animasi muncul
-  if('IntersectionObserver' in window){ var io=new IntersectionObserver(function(es){ es.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); },{rootMargin:'0px 0px -8% 0px'});
-    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); }); }
-  else document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+
+  // pastikan MIFTAHUL melintasi garis tengah (desktop)
+  function fitTitle(){
+    var xt=document.querySelector('.xt'), W=xt.clientWidth;
+    document.querySelectorAll('.xt .w1').forEach(function(w){
+      if(mob.matches){ w.style.paddingLeft=''; return; }
+      w.style.paddingLeft='0'; w.style.display='inline-block'; var tw=w.offsetWidth; w.style.display='';
+      w.style.paddingLeft=Math.max(W*0.05, W*0.6-tw)+'px';
+    });
+    var pl=document.querySelector('.xt .w1').style.paddingLeft;
+    document.querySelectorAll('.xt .sm').forEach(function(x){ x.style.paddingLeft=mob.matches?'':(parseFloat(pl)+4)+'px'; });
+    var mk=document.querySelector('.xt .mark'); if(mk) mk.style.left=mob.matches?'':pl;
+  }
+  fitTitle(); window.addEventListener('resize',fitTitle);
+  if(document.fonts&&document.fonts.ready) document.fonts.ready.then(fitTitle);
   document.getElementById('yr').textContent=new Date().getFullYear();
+  var k0=ids.indexOf(location.hash.slice(1)); go(k0<0?0:k0,true);
 })();
 </script>
 </body>
